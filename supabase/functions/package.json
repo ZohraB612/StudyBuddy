@@ -1,0 +1,27 @@
+{
+  "name": "studybuddy-edge-functions",
+  "version": "1.0.0",
+  "description": "Supabase Edge Functions for StudyBuddy",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "supabase functions deploy",
+    "serve": "supabase functions serve --debug",
+    "logs": "supabase functions logs --follow"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "supabase",
+    "edge-functions",
+    "studybuddy",
+    "education",
+    "ai"
+  ],
+  "author": "StudyBuddy Team",
+  "license": "MIT"
+}
